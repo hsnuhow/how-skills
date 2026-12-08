@@ -21,7 +21,7 @@
 
 ## 存放規則
 
-- 正本只有一份，放在 how-skills 的 `plugins/<plugin>/skills/<skill>/`；不為 Codex、Gemini 另存副本。
+- 正本依 R-070 跟著建立地點走：how-skills 建立或 vendoring 的 skill，正本在 how-skills 的 `plugins/<plugin>/skills/<skill>/`；OpDev 建立的標準型 skill 正本在 OpDev（例外）。各平台都從同一份正本安裝，不為 Codex、Gemini 另存副本；OpDev 為推到專案而存的鎖版副本不算第二份正本。詳見 [SKILL-MANAGER.md](SKILL-MANAGER.md) 的〈正本歸屬（R-070）〉。
 - 平台專屬附加檔（如 Codex 的 `agents/openai.yaml`）不得加進 vendoring 的上游 skill，否則破壞逐位元組原樣；確有需要時另議，並記在該 plugin 的 `NOTICE.md`。
 
 ## 命名規則

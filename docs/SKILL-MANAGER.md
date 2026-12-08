@@ -60,6 +60,9 @@ OpDev 要新增或升級 skill：
 - PR 由技術長審、使用者本人核准合併；合併時鎖定核准的 head（`gh pr merge --match-head-commit`）。
 - 內容由 dev 撰寫、主控驗收（寫的人不驗自己的驗收）。
 
-## 待技術長確認
+## 正本歸屬（R-070）
 
-自研 skill（`team-verify`、`devops-audit`、`web-design-guidelines`、`zh-tw-typography`）的正本目前在 OpDev templates。本文件先照「維持現狀，skill-manager 只負責盤點與跨平台轉換」寫。R-068「新增或管理任何 skill 一律透過 skill-manager」字面上可能涵蓋自研 skill，待技術長裁定。
+依據 R-068、R-070：skill 的正本跟著「在哪裡建立」走。
+
+- (a) **OpDev 建立的標準型 skill**（`team-verify`、`devops-audit`、`web-design-guidelines`、`zh-tw-typography`）：正本在 OpDev。要發佈到 Codex／Gemini 時，skill-manager 從 OpDev 正本取一份鎖版，並記下來源 commit。
+- (b) **how-skills 建立的自研 skill**（例：`web-design-research`）：正本在 how-skills。要推到專案時，OpDev 存鎖版副本（記 how-skills 來源 commit）；升版時 how-skills 合併新版，skill-manager 回報 commit，OpDev 讀 diff 後更新副本。**外部 vendoring 的 skill** 正本同樣在 how-skills（以上游 commit 鎖版，見 `UPSTREAM.tsv`）。
