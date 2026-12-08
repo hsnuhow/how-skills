@@ -1,0 +1,2 @@
+# Align with upstream pbakaus/impeccable .gitattributes: store .cmd as LF in git, check out as CRLF
+*.cmd text eol=crlf
