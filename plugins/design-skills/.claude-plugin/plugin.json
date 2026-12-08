@@ -1,0 +1,8 @@
+{
+  "name": "design-skills",
+  "description": "三個第三方前端設計 skill 原樣收錄（vendoring，未修改、未加 hooks）：pbakaus/impeccable、h3nryprod01/design-taste、nextlevelbuilder/ui-ux-pro-max-skill（7 個 skill）。各 skill 沿用上游自有授權，見 NOTICE.md 與 licenses/。",
+  "version": "0.1.0",
+  "author": {
+    "name": "how"
+  }
+}

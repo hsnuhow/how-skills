@@ -1,0 +1,12 @@
+# design-skills 上游清單（機器讀；格式已對外承諾，勿改欄位）
+# tab 分隔；commit 為 40 碼 SHA；src_path 相對上游 repo 根；dest_path、license_file 相對 plugins/design-skills/
+repo	commit	src_path	dest_path	license_file
+pbakaus/impeccable	f28c8037d990fc9231c2bf7d80bd5e2bdad246dd	.claude/skills/impeccable	skills/impeccable	licenses/impeccable/LICENSE
+h3nryprod01/design-taste	3218793173ba67d88840296a45b0aec189d0a224	.	skills/design-taste	licenses/design-taste/LICENSE
+nextlevelbuilder/ui-ux-pro-max-skill	b423bd51c526f17ba85c9f1f68a9d67e3be98c70	.claude/skills/banner-design	skills/banner-design	licenses/ui-ux-pro-max-skill/LICENSE
+nextlevelbuilder/ui-ux-pro-max-skill	b423bd51c526f17ba85c9f1f68a9d67e3be98c70	.claude/skills/brand	skills/brand	licenses/ui-ux-pro-max-skill/LICENSE
+nextlevelbuilder/ui-ux-pro-max-skill	b423bd51c526f17ba85c9f1f68a9d67e3be98c70	.claude/skills/design	skills/design	licenses/ui-ux-pro-max-skill/LICENSE
+nextlevelbuilder/ui-ux-pro-max-skill	b423bd51c526f17ba85c9f1f68a9d67e3be98c70	.claude/skills/design-system	skills/design-system	licenses/ui-ux-pro-max-skill/LICENSE
+nextlevelbuilder/ui-ux-pro-max-skill	b423bd51c526f17ba85c9f1f68a9d67e3be98c70	.claude/skills/slides	skills/slides	licenses/ui-ux-pro-max-skill/LICENSE
+nextlevelbuilder/ui-ux-pro-max-skill	b423bd51c526f17ba85c9f1f68a9d67e3be98c70	.claude/skills/ui-styling	skills/ui-styling	licenses/ui-ux-pro-max-skill/LICENSE
+nextlevelbuilder/ui-ux-pro-max-skill	b423bd51c526f17ba85c9f1f68a9d67e3be98c70	.claude/skills/ui-ux-pro-max	skills/ui-ux-pro-max	licenses/ui-ux-pro-max-skill/LICENSE
