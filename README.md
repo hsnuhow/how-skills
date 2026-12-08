@@ -158,6 +158,10 @@ git add -A && git commit -m "改了什麼" && git push
 所以 `marketplace update` 會抓到你剛編輯的內容，不必先 push 也能本機測。
 （其他電腦則是從 GitHub 抓。）
 
+**安裝到 Codex／Gemini 使用者層**：用 `scripts/install-user-skills.sh <plugin>`，
+從 how-skills `origin/main` 把該 plugin 的 skill 原樣裝到 `~/.agents/skills`（Codex 與 Gemini CLI 共用），
+可重跑，舊版會先備份。先加 `--dry-run` 看會做什麼。細節見 [docs/CROSS-PLATFORM.md](docs/CROSS-PLATFORM.md)〈同步規則〉。
+
 **各專案的 skill 安裝現況**（與 OpDev 正本的落差）見 [docs/PROJECT-SKILLS.md](docs/PROJECT-SKILLS.md)。
 
 ---
@@ -197,6 +201,8 @@ how-skills/
 │           └── web-design-research/
 │               ├── SKILL.md
 │               └── references/design-sources.md   # 14 個指定參考來源
+├── scripts/
+│   └── install-user-skills.sh           # 安裝到 Codex／Gemini 使用者層（~/.agents/skills）
 ├── README.md
 └── LICENSE
 ```
