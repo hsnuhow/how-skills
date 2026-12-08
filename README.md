@@ -2,6 +2,7 @@
 
 一個 **單一 repo** 的 [Claude Code plugin marketplace](https://code.claude.com/docs/en/plugin-marketplaces)，
 把我常用的 skill 收成可安裝的 plugin，讓它們在**任何一台電腦**上都能用（跨機、可版本控管、可更新）。
+本 repo 由 skill-manager（R-068）管理，範圍含 Claude Code、Codex、Gemini。
 
 - 一個 marketplace：`how-skills`
 - 五個 plugin：[`skill-tools`](plugins/skill-tools/README.md)、[`ponytail`](plugins/ponytail/README.md)、[`media-tools`](plugins/media-tools/README.md)、`taiwan-biz-research`、[`design-skills`](plugins/design-skills/README.md)
@@ -14,6 +15,8 @@
 - [Plugin 一覽與用法](#plugin-一覽與用法)
 - [維護流程](#維護流程)
 - [各專案 skill 總表](docs/PROJECT-SKILLS.md)
+- [skill-manager 職責](docs/SKILL-MANAGER.md)
+- [跨平台 skill（Codex／Gemini）](docs/CROSS-PLATFORM.md)
 - [Repo 結構](#repo-結構)
 - [設計原則](#設計原則)
 - [授權與致謝](#授權與致謝)
