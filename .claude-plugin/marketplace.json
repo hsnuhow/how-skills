@@ -1,6 +1,6 @@
 {
   "name": "how-skills",
-  "description": "Personal Claude Code plugin marketplace: skill management, lean review, media processing, Taiwan business research, and vendored third-party design skills.",
+  "description": "Personal Claude Code plugin marketplace: skill management, lean review, media processing, Taiwan business research, vendored third-party design skills, and research-first web design.",
   "owner": {
     "name": "how"
   },
@@ -33,6 +33,12 @@
       "name": "design-skills",
       "source": "./plugins/design-skills",
       "description": "Third-party frontend design skills vendored byte-for-byte (unmodified, no hooks): pbakaus/impeccable, h3nryprod01/design-taste, and 7 skills from nextlevelbuilder/ui-ux-pro-max-skill. Each keeps its upstream license; see NOTICE.md.",
+      "version": "0.1.0"
+    },
+    {
+      "name": "web-design",
+      "source": "./plugins/web-design",
+      "description": "Research-first web design: before a new site, key page, or major redesign, study real cases from 14 curated sources (site galleries, landing pages, SaaS/pricing, product UI flows, Nuxt UI templates) and turn them into concrete design decisions checked on desktop and mobile.",
       "version": "0.1.0"
     }
   ]
