@@ -1,0 +1,8 @@
+{
+  "name": "nuxt-ui",
+  "description": "Official Nuxt UI v4 agent skill (nuxt/ui) vendored byte-for-byte: unmodified, no hooks. Keeps its upstream MIT license; see NOTICE.md.",
+  "version": "0.1.0",
+  "author": {
+    "name": "how"
+  }
+}

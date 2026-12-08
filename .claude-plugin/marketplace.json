@@ -34,6 +34,12 @@
       "source": "./plugins/design-skills",
       "description": "Third-party frontend design skills vendored byte-for-byte (unmodified, no hooks): pbakaus/impeccable, h3nryprod01/design-taste, and 7 skills from nextlevelbuilder/ui-ux-pro-max-skill. Each keeps its upstream license; see NOTICE.md.",
       "version": "0.1.0"
+    },
+    {
+      "name": "nuxt-ui",
+      "source": "./plugins/nuxt-ui",
+      "description": "Official Nuxt UI v4 agent skill (nuxt/ui) vendored byte-for-byte (unmodified, no hooks). MIT license kept; see NOTICE.md.",
+      "version": "0.1.0"
     }
   ]
 }
