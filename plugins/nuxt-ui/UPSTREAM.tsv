@@ -1,0 +1,4 @@
+# nuxt-ui 上游清單（機器讀；格式已對外承諾，勿改欄位）
+# tab 分隔；commit 為 40 碼 SHA；src_path 相對上游 repo 根；dest_path、license_file 相對 plugins/nuxt-ui/
+repo	commit	src_path	dest_path	license_file
+nuxt/ui	37c05bccc199f6a7e5a14be63c194499512a45fe	skills/nuxt-ui	skills/nuxt-ui	licenses/nuxt-ui/LICENSE.md

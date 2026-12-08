@@ -40,6 +40,12 @@
       "source": "./plugins/web-design",
       "description": "Research-first web design: before a new site, key page, or major redesign, study real cases from 14 curated sources (site galleries, landing pages, SaaS/pricing, product UI flows, Nuxt UI templates) and turn them into concrete design decisions checked on desktop and mobile.",
       "version": "0.1.0"
+    },
+    {
+      "name": "nuxt-ui",
+      "source": "./plugins/nuxt-ui",
+      "description": "Official Nuxt UI v4 agent skill (nuxt/ui) vendored byte-for-byte (unmodified, no hooks). MIT license kept; see NOTICE.md.",
+      "version": "0.1.0"
     }
   ]
 }

@@ -5,7 +5,7 @@
 本 repo 由 skill-manager（R-068）管理，範圍含 Claude Code、Codex、Gemini。
 
 - 一個 marketplace：`how-skills`
-- 六個 plugin：[`skill-tools`](plugins/skill-tools/README.md)、[`ponytail`](plugins/ponytail/README.md)、[`media-tools`](plugins/media-tools/README.md)、`taiwan-biz-research`、[`design-skills`](plugins/design-skills/README.md)、[`web-design`](plugins/web-design/README.md)
+- 七個 plugin：[`skill-tools`](plugins/skill-tools/README.md)、[`ponytail`](plugins/ponytail/README.md)、[`media-tools`](plugins/media-tools/README.md)、`taiwan-biz-research`、[`design-skills`](plugins/design-skills/README.md)、[`web-design`](plugins/web-design/README.md)、[`nuxt-ui`](plugins/nuxt-ui/README.md)
 
 ---
 
@@ -49,6 +49,7 @@ Claude Code 的個人 skill 放在 `~/.claude/skills/`，但那是**本機**的�
 /plugin install taiwan-biz-research@how-skills
 /plugin install design-skills@how-skills
 /plugin install web-design@how-skills
+/plugin install nuxt-ui@how-skills
 ```
 
 安裝後**開一個新的 session** 指令才會載入。
@@ -134,6 +135,14 @@ claude plugin list      # CLI 列出
 指令為 `/web-design:web-design-research`；描述中的觸發條件也會讓它自動載入。修錯字、改資料等不影響設計的維護不適用。
 核心指引是正體中文、通用 Markdown，Codex、Gemini 也能讀取同一份 `SKILL.md`。
 
+### 🧩 nuxt-ui — Nuxt UI v4 官方 skill（原樣收錄）
+> 詳見 [plugins/nuxt-ui/README.md](plugins/nuxt-ui/README.md)
+
+逐位元組原樣收錄 [nuxt/ui](https://github.com/nuxt/ui) 官方的 Nuxt UI v4 skill、未修改、未加 hooks。
+指令 `/nuxt-ui:nuxt-ui`，適用 Vue 專案（Nuxt、Vue＋Vite）。來源 commit 記在 `UPSTREAM.tsv`，授權見 `NOTICE.md` 與 `licenses/`。
+
+⚠️ 上游 SKILL.md 會引導 agent 自行新增遠端 MCP；依 OpDev `STACK.md` R-069 第 8 條，agent 不得自行新增或修改 MCP 設定，見該 plugin README。
+
 ---
 
 ## 維護流程
@@ -194,13 +203,14 @@ how-skills/
 │   ├── media-tools/                     # video-to-gif、pptx-to-pdf、compress-pdf
 │   ├── taiwan-biz-research/             # tw-data、strategy-frameworks、biz-case-workflow
 │   ├── design-skills/                   # 第三方設計 skill 原樣收錄（UPSTREAM.tsv、NOTICE.md、licenses/）
-│   └── web-design/
-│       ├── .claude-plugin/plugin.json
-│       ├── README.md
-│       └── skills/
-│           └── web-design-research/
-│               ├── SKILL.md
-│               └── references/design-sources.md   # 14 個指定參考來源
+│   ├── web-design/
+│   │   ├── .claude-plugin/plugin.json
+│   │   ├── README.md
+│   │   └── skills/
+│   │       └── web-design-research/
+│   │           ├── SKILL.md
+│   │           └── references/design-sources.md   # 14 個指定參考來源
+│   └── nuxt-ui/                         # nuxt/ui 官方 Nuxt UI v4 skill 原樣收錄（UPSTREAM.tsv、NOTICE.md、licenses/）
 ├── scripts/
 │   └── install-user-skills.sh           # 安裝到 Codex／Gemini 使用者層（~/.agents/skills）
 ├── README.md
