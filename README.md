@@ -13,6 +13,7 @@
 - [安裝](#安裝)
 - [Plugin 一覽與用法](#plugin-一覽與用法)
 - [維護流程](#維護流程)
+- [各專案 skill 總表](docs/PROJECT-SKILLS.md)
 - [Repo 結構](#repo-結構)
 - [設計原則](#設計原則)
 - [授權與致謝](#授權與致謝)
@@ -142,6 +143,8 @@ git add -A && git commit -m "改了什麼" && git push
 **開發機小抄**：這台開發機的 marketplace 直接指向本機這個 repo 資料夾，
 所以 `marketplace update` 會抓到你剛編輯的內容，不必先 push 也能本機測。
 （其他電腦則是從 GitHub 抓。）
+
+**各專案的 skill 安裝現況**（與 OpDev 正本的落差）見 [docs/PROJECT-SKILLS.md](docs/PROJECT-SKILLS.md)。
 
 ---
 
