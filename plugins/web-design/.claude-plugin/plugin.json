@@ -1,0 +1,7 @@
+{
+  "name": "web-design",
+  "description": "Research-first web design: before a new site, key page, brand proposal, or major redesign, identify audience, page goal, main task, language and framework, then study real cases from a curated source list (site galleries, landing pages, SaaS and pricing pages, product UI flows, Nuxt UI templates) and turn them into concrete, implementable design decisions checked on desktop and mobile.",
+  "version": "0.1.0",
+  "author": { "name": "how" },
+  "license": "MIT"
+}
