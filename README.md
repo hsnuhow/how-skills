@@ -4,7 +4,7 @@
 把我常用的 skill 收成可安裝的 plugin，讓它們在**任何一台電腦**上都能用（跨機、可版本控管、可更新）。
 
 - 一個 marketplace：`how-skills`
-- 四個 plugin：[`skill-tools`](plugins/skill-tools/README.md)、[`ponytail`](plugins/ponytail/README.md)、[`media-tools`](plugins/media-tools/README.md)、`taiwan-biz-research`
+- 五個 plugin：[`skill-tools`](plugins/skill-tools/README.md)、[`ponytail`](plugins/ponytail/README.md)、[`media-tools`](plugins/media-tools/README.md)、`taiwan-biz-research`、[`design-skills`](plugins/design-skills/README.md)
 
 ---
 
@@ -43,6 +43,7 @@ Claude Code 的個人 skill 放在 `~/.claude/skills/`，但那是**本機**的�
 /plugin install ponytail@how-skills
 /plugin install media-tools@how-skills
 /plugin install taiwan-biz-research@how-skills
+/plugin install design-skills@how-skills
 ```
 
 安裝後**開一個新的 session** 指令才會載入。
@@ -106,6 +107,18 @@ claude plugin list      # CLI 列出
 場外來源（DMA 廣告量、Reuters DNR 付費率、TAICCA 產值）已驗證取法並快照於
 `tw-data/references/external-sources.md`。純 Python 標準庫，無額外依賴。
 
+### 🎨 design-skills — 第三方前端設計 skill（原樣收錄）
+> 詳見 [plugins/design-skills/README.md](plugins/design-skills/README.md)
+
+逐位元組原樣收錄三個上游、未修改、未加 hooks：
+[pbakaus/impeccable](https://github.com/pbakaus/impeccable)（`impeccable`）、
+[h3nryprod01/design-taste](https://github.com/h3nryprod01/design-taste)（`design-taste`）、
+[nextlevelbuilder/ui-ux-pro-max-skill](https://github.com/nextlevelbuilder/ui-ux-pro-max-skill)
+（`ui-ux-pro-max`、`design`、`design-system`、`ui-styling`、`brand`、`banner-design`、`slides`）。
+指令形如 `/design-skills:impeccable`。來源 commit 記在 `UPSTREAM.tsv`，授權見 `NOTICE.md` 與 `licenses/`。
+
+⚠️ impeccable 附帶會下載外部資源的 CLI，部分 skill 會呼叫付費圖像 API；使用限制見該 plugin README（依 OpDev `STACK.md`）。
+
 ---
 
 ## 維護流程
@@ -146,17 +159,20 @@ how-skills/
 │   │       ├── skill-list/SKILL.md
 │   │       ├── skill-status/SKILL.md
 │   │       └── skill-RCM/SKILL.md
-│   └── ponytail/
-│       ├── .claude-plugin/plugin.json
-│       ├── README.md
-│       ├── NOTICE.md                    # 對上游 ponytail 的致謝與改動說明
-│       └── skills/
-│           ├── ponytail/SKILL.md
-│           ├── ponytail-audit/SKILL.md
-│           ├── ponytail-debt/SKILL.md
-│           ├── ponytail-gain/SKILL.md
-│           ├── ponytail-help/SKILL.md
-│           └── ponytail-review/SKILL.md
+│   ├── ponytail/
+│   │   ├── .claude-plugin/plugin.json
+│   │   ├── README.md
+│   │   ├── NOTICE.md                    # 對上游 ponytail 的致謝與改動說明
+│   │   └── skills/
+│   │       ├── ponytail/SKILL.md
+│   │       ├── ponytail-audit/SKILL.md
+│   │       ├── ponytail-debt/SKILL.md
+│   │       ├── ponytail-gain/SKILL.md
+│   │       ├── ponytail-help/SKILL.md
+│   │       └── ponytail-review/SKILL.md
+│   ├── media-tools/                     # video-to-gif、pptx-to-pdf、compress-pdf
+│   ├── taiwan-biz-research/             # tw-data、strategy-frameworks、biz-case-workflow
+│   └── design-skills/                   # 第三方設計 skill 原樣收錄（UPSTREAM.tsv、NOTICE.md、licenses/）
 ├── README.md
 └── LICENSE
 ```
